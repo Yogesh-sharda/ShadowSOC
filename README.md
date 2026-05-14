@@ -62,7 +62,7 @@ This lab covers:
            └────────────────────────────┘
 ```
 
-See full topology → [`architecture/lab-topology.md`](architecture/lab-topology.md)
+See full topology → [`architecture/lab-topology.md`](lab-topology.md)
 
 ---
 
@@ -188,7 +188,7 @@ shadowsoc/
 | Wireshark shows no interfaces | Not rebooted after adding user to wireshark group | Rebooted, then interfaces appeared |
 | HTTP POST returns 501 error | Python's `http.server` doesn't handle POST | Expected — the traffic still fires and Suricata detects it |
 
-Full troubleshooting log → [`docs/troubleshooting.md`](docs/troubleshooting.md)
+Full troubleshooting log → [`docs/troubleshooting.md`](troubleshooting.md)
 
 ---
 
